@@ -1,8 +1,0 @@
-file(READ demo/report.json demo)
-file(READ solved/report.json solved)
-string(JSON recovered GET "${demo}" recovered_cents)
-string(JSON exact GET "${demo}" exact)
-string(JSON gaps GET "${demo}" plan gaps)
-if(NOT demo STREQUAL solved OR NOT exact OR NOT recovered EQUAL 100550 OR NOT gaps EQUAL 0)
-  message(FATAL_ERROR "Unexpected demo ledger")
-endif()

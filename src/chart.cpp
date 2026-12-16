@@ -1,8 +1,8 @@
-#include "slotmosaic/solver.hpp"
+#include "slotmosaic/cli.hpp"
 #include <algorithm>
 #include <sstream>
 using namespace slotmosaic;
-std::string chart(const Day &d, const Result &r) {
+std::string slotmosaic::chart(const Day &d, const Result &r) {
   int lo = 24, hi = 0;
   for (auto &t : d.techs) {
     lo = std::min(lo, t.begin / 60);
