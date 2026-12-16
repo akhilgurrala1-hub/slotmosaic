@@ -1,0 +1,4 @@
+build*/
+slotmosaic-output/
+.DS_Store
+.env*
