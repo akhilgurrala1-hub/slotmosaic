@@ -1,0 +1,22 @@
+{
+  "travel": [[0,15,20],[15,0,15],[20,15,0]],
+  "techs": [
+    {"name":"Reed","begin":480,"end":900,"skills":["HVAC"]},
+    {"name":"Chen","begin":480,"end":960,"skills":["Pipe","Gas"]},
+    {"name":"Diaz","begin":540,"end":1020,"skills":["Panel","Gas"]}
+  ],
+  "jobs": [
+    {"id":"H1","skill":"HVAC","zone":0,"early":600,"late":720,"duration":90,"cents":27000},
+    {"id":"P1","skill":"Pipe","zone":2,"early":615,"late":750,"duration":105,"cents":36500},
+    {"id":"E1","skill":"Panel","zone":1,"early":675,"late":810,"duration":105,"cents":31250},
+    {"id":"H2","skill":"HVAC","zone":0,"early":480,"late":495,"duration":75,"cents":19500},
+    {"id":"P2","skill":"Pipe","zone":2,"early":480,"late":495,"duration":90,"cents":22000},
+    {"id":"E2","skill":"Panel","zone":1,"early":540,"late":555,"duration":90,"cents":28500},
+    {"id":"H3","skill":"HVAC","zone":1,"early":780,"late":780,"duration":120,"cents":41000},
+    {"id":"P3","skill":"Pipe","zone":1,"early":810,"late":825,"duration":135,"cents":47500},
+    {"id":"E3","skill":"Panel","zone":2,"early":870,"late":885,"duration":135,"cents":54000},
+    {"id":"H4","skill":"HVAC","zone":1,"early":570,"late":585,"duration":90,"cents":31050},
+    {"id":"G1","skill":"Gas","zone":1,"early":585,"late":600,"duration":105,"cents":32500},
+    {"id":"G2","skill":"Gas","zone":2,"early":645,"late":660,"duration":105,"cents":37000}
+  ]
+}
