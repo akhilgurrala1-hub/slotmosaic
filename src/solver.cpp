@@ -30,11 +30,12 @@ bool better(Stats a, Stats b) {
          std::tuple{b.cents, b.minutes, -b.idle};
 }
 bool insert(const Day &d, Calendar &c, int job, bool fixed) {
+  Lane trial;
   for (size_t i = 0; i < c.size(); ++i) {
     if (!skilled(d.techs[i], d.jobs[job]))
       continue;
     for (size_t p = 0; p <= c[i].size(); ++p) {
-      Lane trial = c[i];
+      trial.assign(c[i].begin(), c[i].end());
       trial.insert(trial.begin() + p, Visit{job, -1});
       if (place(d, d.techs[i], trial, fixed)) {
         c[i].swap(trial);
@@ -56,11 +57,17 @@ void improve(const Day &d, Calendar &c, const std::vector<int> &order) {
       if (!skilled(d.techs[i], d.jobs[job]))
         continue;
       for (size_t p = 0; p < c[i].size(); ++p) {
-        auto before = measure(d, c);
+        const auto &incoming = d.jobs[job];
+        const auto &outgoing = d.jobs[c[i][p].job];
+        auto gain = std::tie(incoming.cents, incoming.duration) <=>
+                    std::tie(outgoing.cents, outgoing.duration);
+        if (gain < 0)
+          continue;
+        int idle = gain == 0 ? measure(d, c).idle : 0;
         Lane old = c[i];
         c[i][p] = {job, -1};
         if (place(d, d.techs[i], c[i], false) &&
-            better(measure(d, c), before)) {
+            (gain > 0 || measure(d, c).idle < idle)) {
           used[old[p].job] = false;
           used[job] = true;
           break;

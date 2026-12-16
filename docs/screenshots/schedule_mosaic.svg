@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="558" viewBox="0 0 1040 558" role="img" aria-labelledby="title">
+<title id="title">Daily routes before and after repacking</title>
+<defs><pattern id="drive" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#08100d"/></pattern></defs>
+<rect width="100%" height="100%" fill="#f5f1e8"/>
+<g fill="#08100d" font-family="monospace" font-size="14" style="font-variant-numeric:tabular-nums">
+<text x="28" y="43" font-family="Helvetica, sans-serif" font-size="29" font-weight="bold" letter-spacing="-0.03em">SlotMosaic / Daily dispatch</text>
+<text text-anchor="end" x="992" y="41">ARG CORE SOLUTIONS</text>
+<text x="28" y="92" font-weight="bold">01  FIRST FIT</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M172 104v144"/><text x="172" y="92" text-anchor="middle">08:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M263.111 104v144"/><text x="263.111" y="92" text-anchor="middle">09:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M354.222 104v144"/><text x="354.222" y="92" text-anchor="middle">10:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M445.333 104v144"/><text x="445.333" y="92" text-anchor="middle">11:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M536.444 104v144"/><text x="536.444" y="92" text-anchor="middle">12:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M627.556 104v144"/><text x="627.556" y="92" text-anchor="middle">13:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M718.667 104v144"/><text x="718.667" y="92" text-anchor="middle">14:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M809.778 104v144"/><text x="809.778" y="92" text-anchor="middle">15:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M900.889 104v144"/><text x="900.889" y="92" text-anchor="middle">16:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M992 104v144"/><text x="992" y="92" text-anchor="middle">17:00</text>
+<text x="28" y="133">Reed</text><rect x="172" y="128" width="637.778" height="1" fill="#8a8579"/>
+<rect x="172" y="113" width="0" height="30" fill="url(#drive)"/>
+<g><title>H2 / 480 to 555 min</title><rect x="172" y="113" width="113.889" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M172 113v30"/><text x="228.944" y="133" text-anchor="middle" fill="#f5f1e8">H2</text></g>
+<rect x="354.222" y="113" width="0" height="30" fill="url(#drive)"/>
+<g><title>H1 / 600 to 690 min</title><rect x="354.222" y="113" width="136.667" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M354.222 113v30"/><text x="422.556" y="133" text-anchor="middle" fill="#f5f1e8">H1</text></g>
+<rect x="604.778" y="113" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>H3 / 780 to 900 min</title><rect x="627.556" y="113" width="182.222" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M627.556 113v30"/><text x="718.667" y="133" text-anchor="middle" fill="#f5f1e8">H3</text></g>
+<text x="28" y="181">Chen</text><rect x="172" y="176" width="728.889" height="1" fill="#8a8579"/>
+<rect x="172" y="161" width="0" height="30" fill="url(#drive)"/>
+<g><title>P2 / 480 to 570 min</title><rect x="172" y="161" width="136.667" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M172 161v30"/><text x="240.333" y="181" text-anchor="middle" fill="#f5f1e8">P2</text></g>
+<rect x="377" y="161" width="0" height="30" fill="url(#drive)"/>
+<g><title>P1 / 615 to 720 min</title><rect x="377" y="161" width="159.444" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M377 161v30"/><text x="456.722" y="181" text-anchor="middle" fill="#f5f1e8">P1</text></g>
+<rect x="650.333" y="161" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>P3 / 810 to 945 min</title><rect x="673.111" y="161" width="205" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M673.111 161v30"/><text x="775.611" y="181" text-anchor="middle" fill="#f5f1e8">P3</text></g>
+<text x="28" y="229">Diaz</text><rect x="263.111" y="224" width="728.889" height="1" fill="#8a8579"/>
+<rect x="263.111" y="209" width="0" height="30" fill="url(#drive)"/>
+<g><title>E2 / 540 to 630 min</title><rect x="263.111" y="209" width="136.667" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M263.111 209v30"/><text x="331.444" y="229" text-anchor="middle" fill="#f5f1e8">E2</text></g>
+<rect x="468.111" y="209" width="0" height="30" fill="url(#drive)"/>
+<g><title>E1 / 675 to 780 min</title><rect x="468.111" y="209" width="159.444" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M468.111 209v30"/><text x="547.833" y="229" text-anchor="middle" fill="#f5f1e8">E1</text></g>
+<rect x="741.444" y="209" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>E3 / 870 to 1005 min</title><rect x="764.222" y="209" width="205" height="30" fill="#08100d"/>
+<path stroke="#f5f1e8" d="M764.222 209v30"/><text x="866.722" y="229" text-anchor="middle" fill="#f5f1e8">E3</text></g>
+<text x="28" y="311" font-weight="bold">02  REPACKED</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M172 323v144"/><text x="172" y="311" text-anchor="middle">08:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M263.111 323v144"/><text x="263.111" y="311" text-anchor="middle">09:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M354.222 323v144"/><text x="354.222" y="311" text-anchor="middle">10:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M445.333 323v144"/><text x="445.333" y="311" text-anchor="middle">11:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M536.444 323v144"/><text x="536.444" y="311" text-anchor="middle">12:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M627.556 323v144"/><text x="627.556" y="311" text-anchor="middle">13:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M718.667 323v144"/><text x="718.667" y="311" text-anchor="middle">14:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M809.778 323v144"/><text x="809.778" y="311" text-anchor="middle">15:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M900.889 323v144"/><text x="900.889" y="311" text-anchor="middle">16:00</text>
+<path stroke="#8a8579" stroke-opacity=".48" d="M992 323v144"/><text x="992" y="311" text-anchor="middle">17:00</text>
+<text x="28" y="352">Reed</text><rect x="172" y="347" width="637.778" height="1" fill="#8a8579"/>
+<rect x="172" y="332" width="0" height="30" fill="url(#drive)"/>
+<g><title>H2 / 480 to 555 min</title><rect x="172" y="332" width="113.889" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M172 332v30"/><text x="228.944" y="352" text-anchor="middle" fill="#f5f1e8">H2</text></g>
+<rect x="285.889" y="332" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>H4 / 570 to 660 min</title><rect x="308.667" y="332" width="136.667" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M308.667 332v30"/><text x="377" y="352" text-anchor="middle" fill="#f5f1e8">H4</text></g>
+<rect x="445.333" y="332" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>H1 / 675 to 765 min</title><rect x="468.111" y="332" width="136.667" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M468.111 332v30"/><text x="536.444" y="352" text-anchor="middle" fill="#f5f1e8">H1</text></g>
+<rect x="604.778" y="332" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>H3 / 780 to 900 min</title><rect x="627.556" y="332" width="182.222" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M627.556 332v30"/><text x="718.667" y="352" text-anchor="middle" fill="#f5f1e8">H3</text></g>
+<text x="28" y="400">Chen</text><rect x="172" y="395" width="728.889" height="1" fill="#8a8579"/>
+<rect x="172" y="380" width="0" height="30" fill="url(#drive)"/>
+<g><title>P2 / 480 to 570 min</title><rect x="172" y="380" width="136.667" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M172 380v30"/><text x="240.333" y="400" text-anchor="middle" fill="#f5f1e8">P2</text></g>
+<rect x="308.667" y="380" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>G1 / 585 to 690 min</title><rect x="331.444" y="380" width="159.444" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M331.444 380v30"/><text x="411.167" y="400" text-anchor="middle" fill="#f5f1e8">G1</text></g>
+<rect x="490.889" y="380" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>P1 / 705 to 810 min</title><rect x="513.667" y="380" width="159.444" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M513.667 380v30"/><text x="593.389" y="400" text-anchor="middle" fill="#f5f1e8">P1</text></g>
+<rect x="673.111" y="380" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>P3 / 825 to 960 min</title><rect x="695.889" y="380" width="205" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M695.889 380v30"/><text x="798.389" y="400" text-anchor="middle" fill="#f5f1e8">P3</text></g>
+<text x="28" y="448">Diaz</text><rect x="263.111" y="443" width="728.889" height="1" fill="#8a8579"/>
+<rect x="263.111" y="428" width="0" height="30" fill="url(#drive)"/>
+<g><title>E2 / 540 to 630 min</title><rect x="263.111" y="428" width="136.667" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M263.111 428v30"/><text x="331.444" y="448" text-anchor="middle" fill="#f5f1e8">E2</text></g>
+<rect x="399.778" y="428" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>G2 / 645 to 750 min</title><rect x="422.556" y="428" width="159.444" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M422.556 428v30"/><text x="502.278" y="448" text-anchor="middle" fill="#f5f1e8">G2</text></g>
+<rect x="582" y="428" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>E1 / 765 to 870 min</title><rect x="604.778" y="428" width="159.444" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M604.778 428v30"/><text x="684.5" y="448" text-anchor="middle" fill="#f5f1e8">E1</text></g>
+<rect x="764.222" y="428" width="22.7778" height="30" fill="url(#drive)"/>
+<g><title>E3 / 885 to 1020 min</title><rect x="787" y="428" width="205" height="30" fill="#1f7a5a"/>
+<path stroke="#f5f1e8" d="M787 428v30"/><text x="889.5" y="448" text-anchor="middle" fill="#f5f1e8">E3</text></g>
+<rect x="28" y="523" width="26" height="16" fill="url(#drive)"/><text x="64" y="536">Travel buffer</text><text x="280" y="536">Solid blocks = service visits</text><text x="992" text-anchor="end" y="536">Local time / thin line = available shift</text></g></svg>

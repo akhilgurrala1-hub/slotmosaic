@@ -1,0 +1,24 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - build: Release
+            sanitize: 'OFF'
+          - build: Debug
+            sanitize: 'ON'
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - run: cmake -S . -B build -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_BUILD_TYPE=${{ matrix.build }} -DSANITIZE=${{ matrix.sanitize }}
+      - run: cmake --build build --parallel 2
+      - run: ctest --test-dir build --output-on-failure
+      - run: |
+          build/slotmosaic demo
+          test -s slotmosaic-output/report.md
+          test -s slotmosaic-output/report.json
+          cmp slotmosaic-output/schedule_mosaic.svg docs/screenshots/schedule_mosaic.svg
